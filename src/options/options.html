@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AR Filters Options</title>
+    <link rel="stylesheet" href="options.css">
+</head>
+<body>
+    <h1>AR Filters Options</h1>
+    <div>
+        <label for="filterSelection">Select Filter:</label>
+        <select id="filterSelection">
+            <option value="none">None</option>
+            <option value="faceMesh">Face Mesh</option>
+            <option value="hands">Hands</option>
+            <!-- Add more filter options as needed -->
+        </select>
+    </div>
+    <div>
+        <label for="filterIntensity">Filter Intensity:</label>
+        <input type="range" id="filterIntensity" min="0" max="100" value="50">
+    </div>
+    <button id="saveOptions">Save Options</button>
+    <script src="options.js"></script>
+</body>
+</html>

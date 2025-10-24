@@ -1,0 +1,27 @@
+{
+  "name": "realtime-ar-filters-extension",
+  "version": "1.0.0",
+  "description": "A Chrome extension for real-time AR filters using MediaPipe.",
+  "main": "src/background/service_worker.js",
+  "scripts": {
+    "build": "webpack --mode production",
+    "dev": "webpack --mode development",
+    "test": "jest"
+  },
+  "keywords": [
+    "chrome",
+    "extension",
+    "AR",
+    "filters",
+    "MediaPipe"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+  },
+  "devDependencies": {
+    "webpack": "^5.64.4",
+    "webpack-cli": "^4.9.1",
+    "jest": "^27.0.6"
+  }
+}
