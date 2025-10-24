@@ -8,6 +8,9 @@
     "storage",
     "tabs"
   ],
+  "optional_permissions": [
+    "camera"
+  ],
   "host_permissions": [
     "<all_urls>"
   ],
@@ -35,9 +38,11 @@
   "web_accessible_resources": [
     {
       "resources": [
+        "src/content/filters/*",
         "src/content/filters/effects/*",
-        "src/camera/camera.html",
-        "src/camera/camera.js"
+        "src/camera/*",
+        "src/mediapipe/*",
+        "src/util/*"
       ],
       "matches": [
         "<all_urls>"

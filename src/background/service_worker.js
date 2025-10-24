@@ -11,6 +11,6 @@ self.addEventListener('message', (event) => {
     // Handle messages from the content script or popup
 });
 
-self.addEventListener('fetch', (event) => {
-    // Handle fetch events if necessary
-});
+// Note: Removed empty fetch event handler to prevent navigation overhead
+// If you need to intercept network requests in the future, add the fetch handler back
+// with proper event.respondWith() logic
